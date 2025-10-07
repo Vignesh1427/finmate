@@ -1,0 +1,152 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  width: 230px;
+  background-color: #f7f7f7;
+  padding: 1.5rem;
+  border-right: 1px solid #ddd;
+}
+
+.app-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+  color: #007ad9;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 1rem;
+}
+
+.sidebar li a {
+  text-decoration: none;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+.sidebar li a:hover {
+  color: #007ad9;
+}
+
+.sidebar li.active a {
+  font-weight: 600;
+  color: #007ad9;
+}
+
+.main {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #333; /* Root Layout */
+  .layout {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    font-family: "Segoe UI", sans-serif;
+    overflow: hidden;
+  }
+
+  /* Sidebar */
+  .sidebar {
+    width: 230px;
+    background-color: #f7f7f7;
+    padding: 1.5rem;
+    border-right: 1px solid #ddd;
+    flex-shrink: 0;
+  }
+
+  .app-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    color: #007ad9;
+  }
+
+  .sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .sidebar li {
+    margin-bottom: 1rem;
+  }
+
+  .sidebar li a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+  }
+
+  .sidebar li a:hover {
+    color: #007ad9;
+  }
+
+  .sidebar li.active a {
+    font-weight: 600;
+    color: #007ad9;
+  }
+
+  /* Main Area */
+  .main {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    width: calc(100% - 230px);
+    overflow: hidden;
+  }
+
+  .header {
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    flex-shrink: 0;
+  }
+
+  .header h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+  }
+
+  /* Content fills remaining height and width */
+  .content {
+    flex-grow: 1;
+    /* padding: 2rem; */
+    background-color: #f5f7fa;
+    overflow-y: auto;
+  }
+}
